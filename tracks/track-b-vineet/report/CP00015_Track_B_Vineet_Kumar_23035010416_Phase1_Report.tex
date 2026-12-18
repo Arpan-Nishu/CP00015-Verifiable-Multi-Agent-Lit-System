@@ -1,0 +1,186 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\DeclareFontFamily{OMX}{ztmcm}{}\DeclareFontShape{OMX}{ztmcm}{m}{n}{<-> cmex10}{}
+\renewcommand{\rmdefault}{ptm}
+\renewcommand{\sfdefault}{ptm}
+\renewcommand{\ttdefault}{ptm}
+
+\makeatletter
+\renewcommand\normalsize{%
+  \@setfontsize\normalsize{14pt}{18pt}%
+  \abovedisplayskip 12\p@ \@plus3\p@ \@minus4\p@
+  \abovedisplayshortskip 6\p@ \@plus3\p@
+  \belowdisplayshortskip 7\p@ \@plus3.5\p@ \@minus3\p@
+  \belowdisplayskip \abovedisplayskip
+  \let\@listi\@listI}
+\normalsize
+\renewcommand\large{\@setfontsize\large{16pt}{20pt}}
+\renewcommand\Large{\@setfontsize\Large{18pt}{23pt}}
+\renewcommand\LARGE{\@setfontsize\LARGE{21pt}{27pt}}
+\renewcommand\huge{\@setfontsize\huge{24pt}{30pt}}
+\renewcommand\Huge{\@setfontsize\Huge{26pt}{33pt}}
+\DeclareMathSizes{16}{16}{12.5}{12.5}
+\DeclareMathSizes{14}{14}{12.5}{12.5}
+\DeclareMathSizes{12.5}{12.5}{12.5}{12.5}
+\makeatother
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\tblfont}{\fontsize{12.5pt}{15.5pt}\selectfont}
+\newcommand{\hdrfont}{\fontsize{12.2pt}{15.0pt}\selectfont}
+\RequirePackage{setspace}
+\newcommand{\capspacing}{\setstretch{1.56}%
+\setlength{\normalbaselineskip}{28pt}%
+\setbox\strutbox=\hbox{\vrule height .7\normalbaselineskip depth .3\normalbaselineskip width 0pt}}
+
+\usepackage[margin=0.75in,headheight=28pt]{geometry}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{amsmath,amssymb}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=iitgnavy,citecolor=iitgteal,urlcolor=iitgnavy]{hyperref}
+
+\definecolor{iitgnavy}{HTML}{1B365D}
+\definecolor{docink}{HTML}{183153}
+\definecolor{iitgcrimson}{HTML}{8A2438}
+\definecolor{iitgteal}{HTML}{0D7468}
+\definecolor{softgray}{HTML}{4A5D75}
+
+\color{docink}
+\arrayrulecolor{iitgnavy}
+\setlength{\arrayrulewidth}{0.6pt}
+\renewcommand{\arraystretch}{1.22}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\Large\bfseries\upshape\color{iitgnavy}}{\thesection.}{0.5em}{}[\vspace{2pt}{\color{iitgnavy}\titlerule[0.8pt]}]
+\titleformat{\subsection}{\large\bfseries\upshape\color{iitgcrimson}}{\thesubsection}{0.5em}{}
+
+\captionsetup[table]{font=normalsize,labelfont={bf,color=iitgnavy},textfont={bf,color=docink},labelsep=colon,justification=raggedright,singlelinecheck=false,skip=6pt}
+\captionsetup[figure]{font=normalsize,labelfont={bf,color=iitgnavy},textfont={bf,color=docink},labelsep=colon,justification=raggedright,singlelinecheck=false,skip=6pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\hdrfont\color{softgray}\textbf{CP00015 Student Report} $\cdot$ Vineet Kumar}
+\fancyhead[R]{\hdrfont\color{softgray}Roll 23035010416}
+\fancyfoot[L]{\hdrfont\color{softgray}Indian Institute of Technology Guwahati (OES 36-Credit Capstone)}
+\fancyfoot[R]{\hdrfont\color{iitgnavy}\textbf{Page \thepage}}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\includegraphics[height=1.7cm]{IIT_Guwahati_Logo.png}\\[0.35cm]
+{\large\bfseries\color{iitgcrimson}INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI \\ OUTREACH EDUCATION AND SKILLING (OES) CAPSTONE REPORT}\\[0.45cm]
+{\color{iitgnavy}\rule{\textwidth}{1.5pt}}\\[0.30cm]
+{\LARGE\bfseries\color{iitgnavy}Building an AI That Cannot Lie: A Self-Verifying Multi-Agent System for Scientific Literature\\[0.18cm] --- Phase I: Track B: Constrained Extraction \& SI Unit QA Lead}\\[0.30cm]
+{\color{iitgnavy}\rule{\textwidth}{1.5pt}}\\[0.55cm]
+{\Large\bfseries\color{iitgnavy}Vineet Kumar (Roll No.\ 23035010416)}\\[0.20cm]
+{\normalsize\color{docink}Email: \texttt{vineet0416@op.iitg.ac.in} $\cdot$ Git Branch: \texttt{track-b-vineet}}\\
+{\normalsize\color{docink}Module File: \texttt{src/si\_unit\_normalizer.py} $\cdot$ KPI Target: \textbf{Unit Error < 2\%, F1 >= 0.82}}\\[0.45cm]
+{\normalsize\color{docink}\textbf{Capstone Code:} CP00015 $\cdot$ \textbf{Credit Allocation:} 12 Credits (Phase I) / 36 Credits Total}\\
+{\normalsize\color{docink}\textbf{Project Mentor:} Arpan~Nishu (Dept.\ of Biosciences and Bioengineering, \texttt{n.arpan@iitg.ac.in})}\\
+\vfill
+{\normalsize\color{softgray}Royal Academic 14\,pt Times Template $\cdot$ Verified Contract \& Test Governance}
+\end{center}
+\end{titlepage}
+
+\clearpage
+\normalsize
+\capspacing
+
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}
+This report documents the design, interface contracts, mathematical metrics, and deterministic software tests completed by Vineet Kumar (Roll No.\ 23035010416) for \textbf{Track B: Constrained Extraction \& SI Unit QA Lead} within IIT Guwahati Capstone \textbf{CP00015}. Component scope delivers Constrained ExtractedRow validation wrapper, International System of Units (SI) concentration normalizer, and null-value enum guards (Field F1 >= 0.82, Unit Error < 2.0\%). All empirical metrics report strictly from version-controlled evaluation runs and deterministic \texttt{pytest} suites without unverified claims.
+
+\noindent\textbf{Index Terms:} Artificial Intelligence; Machine Learning; Multi-Agent Systems; Reproducibility; Verification.
+
+\clearpage
+\normalsize
+\capspacing
+
+\section{Phase Continuity and Assigned Component Architecture}\label{sec:continuity}
+Following IIT Guwahati Outreach Education and Skilling (OES) Capstone policy, the primary project title remains identical across Phase I, Phase II, and Phase III submissions. Any continuing Phase II or Phase III submission explicitly cites the preceding phase report (`CP00015 Phase Report, Vineet Kumar, Roll No.\ 23035010416') and summarizes incremental improvements over recorded baselines \cite{lewis2020rag}.
+
+Table~\ref{tab:student_scope} defines the three-trimester 12-credit deliverable progression, input/output contracts, and measurable acceptance gates owned by Vineet Kumar.
+
+\begin{table}[htbp]
+\centering
+\caption{Personalized Phase I--III milestone matrix and contract boundaries for Vineet Kumar (Track B: Constrained Extraction \& SI Unit QA Lead).}
+\label{tab:student_scope}
+{\tblfont
+\begin{tabularx}{\textwidth}{|L{3.0cm}|L{5.6cm}|Y|}
+\hline
+\rowcolor{iitgnavy}\textcolor{white}{\textbf{Dimension / Phase}} & \textcolor{white}{\textbf{Assigned Engineering Specification}} & \textcolor{white}{\textbf{Acceptance Boundary}} \\ \hline\hline
+\textbf{Consumed Inputs} & Reranked PassageChunk windows from Track A2 + schema\_v1.json \& baseline QLoRA/Outlines ExtractedRow candidates & Validated against frozen cohort schema. \\ \hline
+\textbf{Emitted Outputs} & Canonicalized ExtractedRow objects obeying DoseUnit \& null-consistency invariants & Passes all canonical contract assertions. \\ \hline
+\textbf{Phase I (12 Cr)} & Implement deterministic concentration string normalizer (uM, nM, mM, ug/mL, mg/kg), Outlines schema guard, and Pydantic validator suite. & Track \texttt{pytest} suite passes 100\%. \\ \hline
+\textbf{Phase II (12 Cr)} & Couple 4-bit QLoRA/Outlines extraction wrapper with multi-pass range, IC50, and Unicode Greek mu normalization (< 2\% unit error, F1 >= 0.82). & Meets target metric \textbf{Unit Error < 2\%, F1 >= 0.82}. \\ \hline
+\textbf{Phase III (12 Cr)} & Certify < 2.0\% unit-conversion error and 0\% invalid JSON across the blind 15-paper pharmacognosy evaluation split. & End-to-end cohort release \& reproducible audit. \\ \hline
+\end{tabularx}}
+\end{table}
+\normalsize\capspacing
+
+\section{Formal Mathematical Formulation: Deterministic Unit Error Rate \& Constrained Field F1}\label{sec:math}
+Primary quantitative evaluation for Track B: Constrained Extraction \& SI Unit QA Lead is defined formally by Eq.~(\ref{eq:track_kpi}) \cite{lewis2020rag}.
+\begin{equation}\label{eq:track_kpi}
+\mathrm{UER} = \frac{|\{r \in \mathcal{R} : \mathrm{unit\_bad}(r) \;\vee\; \mathrm{null\_conflict}(r)\}|}{|\mathcal{R}|} < 0.02, \qquad F_{1} = \frac{2PR}{P+R} \ge 0.82.
+\end{equation}
+Here $\mathrm{UER}$ denotes unit error rate over extracted rows $\mathcal{R}$, catching illegal concentration units or null-enum conflicts, while $F_{1}$ measures strict field extraction accuracy.
+
+\section{AI vs.\ ML Partitioning, Tool Matrix, and Data Governance}\label{sec:gov}
+This module distinguishes symbolic Artificial Intelligence (AI) constraint enforcement from statistical Machine Learning (ML $\subset$ AI) estimation. All datasets maintain strict segregation across training partitions, blind held-out evaluations, and synthetic stress suites without external telemetry leaks. Table~\ref{tab:student_tools} records each selected algorithm or tool, its mathematical role, merits, and limitations.
+
+\begin{table}[htbp]
+\centering
+\caption{Selected AI and ML tools for Track B: Constrained Extraction \& SI Unit QA Lead with roles, merits, and limitations.}
+\label{tab:student_tools}
+{\tblfont
+\begin{tabularx}{\textwidth}{|L{2.8cm}|L{3.2cm}|L{4.0cm}|Y|}
+\hline
+\rowcolor{iitgnavy}\textcolor{white}{\textbf{Tool Name}} & \textcolor{white}{\textbf{AI / ML Class}} & \textcolor{white}{\textbf{Concrete Merits}} & \textcolor{white}{\textbf{Known Limitation}} \\ \hline\hline
+\textbf{SI Dimension Parser} & Deterministic Engine (Symbolic AI) & Converts micro/milli/nano symbols cleanly with zero randomness. & Ambiguous weight/volume strings flag manual review. \\ \hline
+\textbf{Outlines + Null-Enum Guard} & Schema Verifier (Symbolic AI + ML) & Enforces valid JSON and dose\_value=None strictly on not\_stated rows. & Does not check source sentence faithfulness alone. \\ \hline
+\end{tabularx}}
+\end{table}
+\normalsize\capspacing
+
+\section{Baseline Verification Summary and Weekly Cadence}\label{sec:results}
+Students allocate 10--12 focused hours weekly to software implementation, unit verification, error analysis, and structured technical writing across all twelve weeks per phase. Logged baseline metrics and pytest verification summaries populate directly from reproducible Comma-Separated Values (CSV) outputs across Phase I through Phase III reports.
+
+\section*{List of Abbreviations}
+\addcontentsline{toc}{section}{List of Abbreviations}
+\begin{table}[htbp]
+\centering
+\caption{Alphabetical list of technical abbreviations used across this report.}
+\label{tab:student_abbrev}
+{\tblfont
+\begin{tabularx}{\textwidth}{|L{3.0cm}|Y|L{3.0cm}|Y|}
+\hline
+\rowcolor{iitgnavy}\textcolor{white}{\textbf{Abbrev.}} & \textcolor{white}{\textbf{Full Expansion}} & \textcolor{white}{\textbf{Abbrev.}} & \textcolor{white}{\textbf{Full Expansion}} \\ \hline\hline
+\textbf{AI} & Artificial Intelligence & \textbf{ML} & Machine Learning \\ \hline
+\textbf{CSV} & Comma-Separated Values & \textbf{OES} & Outreach Education and Skilling \\ \hline
+\textbf{DOI} & Digital Object Identifier & \textbf{PDF} & Portable Document Format \\ \hline
+\textbf{JSON} & JavaScript Object Notation & \textbf{SHA} & Secure Hash Algorithm \\ \hline
+\end{tabularx}}
+\end{table}
+\normalsize\capspacing
+Table~\ref{tab:student_abbrev} expands every technical abbreviation referenced in this report.
+
+\begin{thebibliography}{1}
+\normalsize\capspacing
+\bibitem{lewis2020rag} P.~Lewis, E.~Perez, A.~Piktus, et~al., ``Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,'' \textit{Advances in Neural Information Processing Systems (NeurIPS)}, 2020.
+\end{thebibliography}
+
+\end{document}
