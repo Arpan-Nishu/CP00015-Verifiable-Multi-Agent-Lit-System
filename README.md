@@ -1,49 +1,49 @@
-# CP00015: Building an AI That Cannot Lie (Self-Verifying Multi-Agent Literature Extraction)
+# CP00015: Building an AI That Cannot Lie: A Self-Verifying Multi-Agent System for Scientific Literature
 
-**Programme:** Indian Institute of Technology Guwahati (`IITG`) — Outreach Education and Skilling (`OES`) B.Sc. (Hons.) in Data Science & AI (36 Credits, Phases I–III)  
-**Project Mentor:** Arpan Nishu (`n.arpan@iitg.ac.in`, Dept. of Biosciences and Bioengineering)  
-**Doctoral Supervisor:** Prof. Nanda Kishore (`nkishore@iitg.ac.in`, Dept. of Chemical Engineering)
+**Programme:** Indian Institute of Technology Guwahati (`IITG`) — Outreach Education and Skilling (`OES`) B.Sc. (Hons.) in Data Science & Artificial Intelligence (`36` Credits across Phases I, II, and III)  
+**Project Mentor:** Arpan Nishu (`n.arpan@iitg.ac.in`, Ph.D. Scholar, Roll No. `246106004`, BSBE, IIT Guwahati)  
+**Doctoral Supervisor:** Prof. Nanda Kishore (`nkishore@iitg.ac.in`, Professor, Dept. of Chemical Engineering, IIT Guwahati)  
+**Interactive Student Learning Portal:** Open [`docs/index.html`](docs/index.html) (or GitHub Pages) for one-click Self-Learning Textbooks, Word exports, 15-Day Slide Templates, and **Google Colab** Interactive Python Labs.
 
-Context-isolated biomedical literature extraction anchored in Rheumatoid Arthritis phytochemical papers with zero-fabrication verification.
+> **Non-Overlap Sub-Track Architecture (`CP00015`):** **Ankur (`23035010351`)** starts directly at **Track A2 Objective 2** (`reranker_ablation.py`, branch `track-a2-obj2-ankur`) downstream of **Sandeep** (`Track A2-I`, `hybrid_retriever.py`), and **Nitin Kushwah (`23035010381`)** starts directly at **Track D1 Objective 2** (`conflict_resolver.py`, branch `track-d1-obj2-nitin`) downstream of **Sagar Pundir** (`Track D1-I`, `evidence_synthesizer.py`)—guaranteeing 0% code overlap.
 
 ## System Architecture
 
 ```mermaid
 flowchart LR
-    A1["Track A1: Corpus Parser"] --> A2["Track A2: Hybrid RRF"]
-    A2 --> B1["Track B1: QLoRA Extractor"]
-    B1 --> B2["Track B2: Unit QA"]
-    A2 -->|Raw Sentences Bypass| C1["Track C1: Blind Verifier"]
-    B2 --> C1
-    C2["Track C2: Red-Team Traps"] --> C1
-    C1 --> D1["Track D1: SHA-256 SQLite"]
-    D1 --> D2["Track D2: Baselines & McNemar"]
-    D1 --> D3["Track D3: Audit UI & Kappa"]
+    A1["Track A1: Corpus Parser"] --> A2I["Track A2-I (Obj-1): Hybrid RRF"]
+    A2I --> A2II["Track A2-II (Obj-2, Ankur): Cross-Encoder Reranker"]
+    A2II --> B["Track B: Outlines JSON & SI Unit QA"]
+    A2I -->|Raw Sentence Bypass| C1["Track C1: Context-Isolated NLI Veto"]
+    B --> C1
+    C2["Track C2: 600+ Seeded Traps"] --> C1
+    C1 --> D1I["Track D1-I (Obj-1): SHA-256 SQLite Ledger"]
+    D1I --> D1II["Track D1-II (Obj-2, Nitin): Cross-Study Conflict Resolver"]
+    D1II --> D2["Track D2: 3 Baselines & McNemar"]
+    D1II --> D3["Track D3: Cohen Kappa & Audit UI"]
 ```
 
-## Student Tracks & Feature Branches (9 Parallel Tracks)
+## Student Tracks, Branches & Self-Contained 10-Chapter Textbooks (10 Non-Overlapping Tracks)
 
-| Roll No. | Student | Track & Role | Branch | Owned Module | Examiner KPI |
-|---|---|---|---|---|---|
-| `23035010036` | Asish Kumar Patra | Track A1: Corpus Engineer | `track-a1-asish` | `code/src/corpus_parser.py` | `Span Fidelity >= 99%` |
-| `23035010248` | Sandeep | Track A2: Retrieval Engineer | `track-a2-sandeep` | `code/src/hybrid_retriever.py` | `Recall@5 >= 0.88` |
-| `23035010381` | Nitin Kushwah | Track B1: Fine-Tuning Lead | `track-b1-nitin` | `code/src/qlora_extractor.py` | `Extraction F1 >= 0.82` |
-| `23035010416` | Vineet Kumar | Track B2: Extraction QA & Unit Normalizer | `track-b2-vineet` | `code/src/si_unit_normalizer.py` | `Unit Error < 2%` |
-| `23035010563` | Akash Chauhan | Track C1: Verifier Architect | `track-c1-akash` | `code/src/nli_verifier.py` | `0.0% Fabrication` |
-| `23035010680` | Arpit Raj | Track C2: Adversarial QA Lead | `track-c2-arpit` | `code/src/adversarial_corruptor.py` | `Interception >= 92%` |
-| `23035010935` | Sagar Pundir | Track D1: Synthesizer Lead | `track-d1-sagar` | `code/src/evidence_synthesizer.py` | `100% SHA-256 Lineage` |
-| `23035011036` | Ujjwal Gupta | Track D2: Evaluation Lead | `track-d2-ujjwal` | `code/src/benchmark_evaluator.py` | `McNemar p < 0.01` |
-| `23035010418` | Shivanya Rathaur | Track D3: Audit UI & Agreement Lead | `track-d3-shivanya` | `code/src/audit_ui_kappa.py` | `Cohen Kappa >= 0.75` |
+| Roll No. | Student | Track & Role | Git Branch | Owned Module | Exit KPI | Self-Learning Monograph & Colab |
+|---|---|---|---|---|---|---|
+| `23035010036` | **Asish Kumar Patra** | Track A1: Corpus Engineer | `track-a1-asish` | `code/src/corpus_parser.py` | `Span Fidelity >= 99%` | [PDF](tracks/track-a1-asish/self_learning/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a1-asish/tracks/track-a1-asish/self_learning/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_Self_Learning_Labs.ipynb) |
+| `23035010248` | **Sandeep** | Track A2-I: Hybrid Retrieval Lead | `track-a2-sandeep` | `code/src/hybrid_retriever.py` | `Base Recall@5 >= 0.88` | [PDF](tracks/track-a2-sandeep/self_learning/CP00015_Track_A2_I_Sandeep_23035010248_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a2-sandeep/tracks/track-a2-sandeep/self_learning/CP00015_Track_A2_I_Sandeep_23035010248_Self_Learning_Labs.ipynb) |
+| `23035010351` | **Ankur** | Track A2-II: Reranking & Retrieval Ablation Lead (Obj-2 Entry) | `track-a2-obj2-ankur` | `code/src/reranker_ablation.py` | `Rerank Recall@5 >= 0.91` | [PDF](tracks/track-a2-obj2-ankur/self_learning/CP00015_Track_A2_II_Ankur_23035010351_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a2-obj2-ankur/tracks/track-a2-obj2-ankur/self_learning/CP00015_Track_A2_II_Ankur_23035010351_Self_Learning_Labs.ipynb) |
+| `23035010416` | **Vineet Kumar** | Track B: Constrained Extraction & SI Unit QA Lead | `track-b-vineet` | `code/src/si_unit_normalizer.py` | `Unit Error < 2%, F1 >= 0.82` | [PDF](tracks/track-b-vineet/self_learning/CP00015_Track_B_Vineet_Kumar_23035010416_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-b-vineet/tracks/track-b-vineet/self_learning/CP00015_Track_B_Vineet_Kumar_23035010416_Self_Learning_Labs.ipynb) |
+| `23035010563` | **Akash Chauhan** | Track C1: Verifier Architect | `track-c1-akash` | `code/src/nli_verifier.py` | `0.0% Fabrication` | [PDF](tracks/track-c1-akash/self_learning/CP00015_Track_C1_Akash_Chauhan_23035010563_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-c1-akash/tracks/track-c1-akash/self_learning/CP00015_Track_C1_Akash_Chauhan_23035010563_Self_Learning_Labs.ipynb) |
+| `23035010680` | **Arpit Raj** | Track C2: Adversarial QA Lead | `track-c2-arpit` | `code/src/adversarial_corruptor.py` | `Interception >= 92%` | [PDF](tracks/track-c2-arpit/self_learning/CP00015_Track_C2_Arpit_Raj_23035010680_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-c2-arpit/tracks/track-c2-arpit/self_learning/CP00015_Track_C2_Arpit_Raj_23035010680_Self_Learning_Labs.ipynb) |
+| `23035010935` | **Sagar Pundir** | Track D1-I: Evidence Ledger Synthesizer Lead | `track-d1-sagar` | `code/src/evidence_synthesizer.py` | `100% SHA-256 Lineage` | [PDF](tracks/track-d1-sagar/self_learning/CP00015_Track_D1_I_Sagar_Pundir_23035010935_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d1-sagar/tracks/track-d1-sagar/self_learning/CP00015_Track_D1_I_Sagar_Pundir_23035010935_Self_Learning_Labs.ipynb) |
+| `23035010381` | **Nitin Kushwah** | Track D1-II: Cross-Study Conflict & Discrepancy Lead (Obj-2 Entry) | `track-d1-obj2-nitin` | `code/src/conflict_resolver.py` | `Conflict F1 >= 0.90` | [PDF](tracks/track-d1-obj2-nitin/self_learning/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d1-obj2-nitin/tracks/track-d1-obj2-nitin/self_learning/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_Self_Learning_Labs.ipynb) |
+| `23035011036` | **Ujjwal Gupta** | Track D2: Evaluation & Significance Lead | `track-d2-ujjwal` | `code/src/benchmark_evaluator.py` | `McNemar p < 0.01` | [PDF](tracks/track-d2-ujjwal/self_learning/CP00015_Track_D2_Ujjwal_Gupta_23035011036_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d2-ujjwal/tracks/track-d2-ujjwal/self_learning/CP00015_Track_D2_Ujjwal_Gupta_23035011036_Self_Learning_Labs.ipynb) |
+| `23035010418` | **Shivanya Rathaur** | Track D3: Audit UI & Agreement Lead | `track-d3-shivanya` | `code/src/audit_ui_kappa.py` | `Cohen Kappa >= 0.75` | [PDF](tracks/track-d3-shivanya/self_learning/CP00015_Track_D3_Shivanya_Rathaur_23035010418_Self_Learning_Monograph.pdf) &middot; [Colab](https://colab.research.google.com/github/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d3-shivanya/tracks/track-d3-shivanya/self_learning/CP00015_Track_D3_Shivanya_Rathaur_23035010418_Self_Learning_Labs.ipynb) |
 
-## Quickstart & Deterministic Verification
+## Day-1 Student Access & Verification
 
 ```bash
-cd code
-pip install -r requirements.txt
-pytest -v
+git clone https://github.com/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System
+git checkout <your-branch>
+python3 -m pip install -r code/requirements.txt
+python3 -m pytest -v code/tests/
 ```
-
-## 15-Day Bi-Weekly Review & Visual Work-Done Standard
-1. Work strictly on your assigned `track-*` branch off `main`.
-2. Update `tracks/<your-branch>/WEEKLY_LOG.md` and `tracks/<your-branch>/*_BiWeekly_15Day_Meeting_Template.pptx` with visual progress bars, generated benchmark plots, and error logs (Grade `A+` `19/19` under TeXPad SlideKit).
-3. Open a Pull Request into `main` only after `pytest -v` passes `100%` locally.
