@@ -28,7 +28,7 @@ python3 src/conflict_resolver.py
 
 ### Way C — Official GitHub Branch & Pull Request Workflow
 ```bash
-git clone https://github.com/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+git clone https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
 cd CP00015-Verifiable-Multi-Agent-Lit-System
 git checkout track-d1-obj2-nitin
 python3 -m pytest -v code/tests/

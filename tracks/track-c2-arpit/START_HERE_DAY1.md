@@ -26,7 +26,7 @@ python3 src/adversarial_corruptor.py
 
 ### Way C — Official GitHub Branch & Pull Request Workflow
 ```bash
-git clone https://github.com/arpannishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+git clone https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
 cd CP00015-Verifiable-Multi-Agent-Lit-System
 git checkout track-c2-arpit
 python3 -m pytest -v code/tests/

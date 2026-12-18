@@ -1,6 +1,6 @@
 # Code ownership per IIT Guwahati OES Capstone Track (CP00015 v3.0)
-* @arpannishu
-/code/contracts/ @arpannishu
+* @Arpan-Nishu
+/code/contracts/ @Arpan-Nishu
 /code/src/corpus_parser.py # Asish Kumar Patra (23035010036)
 /tracks/track-a1-asish/ # Asish Kumar Patra (23035010036)
 /code/src/hybrid_retriever.py # Sandeep (23035010248)
