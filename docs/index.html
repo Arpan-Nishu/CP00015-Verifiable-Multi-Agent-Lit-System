@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IIT Guwahati OES Capstone Student Learning Portal — CP00015</title>
+  <style>
+    :root {
+      --navy: #1B365D;
+      --ink: #183153;
+      --crimson: #8A2438;
+      --emerald: #0D7468;
+      --gold: #B87C18;
+      --ice: #EEF3F9;
+      --cream: #FDF7EB;
+      --border: #C9D8EA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--ink);
+      background: #F8FAFD;
+    }
+    header {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 2.2rem 1.5rem;
+      border-bottom: 5px solid var(--gold);
+    }
+    .wrap { max-width: 1220px; margin: 0 auto; }
+    .kicker { color: #ECD8A0; font-weight: bold; letter-spacing: 0.04em; font-size: 0.95rem; text-transform: uppercase; }
+    h1 { margin: 0.4rem 0 0.5rem; font-size: 2rem; line-height: 1.25; }
+    .sub { margin: 0; color: #E3ECF7; font-size: 1.05rem; }
+    .howto {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-left: 6px solid var(--emerald);
+      border-radius: 8px;
+      padding: 1.1rem 1.4rem;
+      margin: 1.5rem auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+      gap: 1.25rem;
+      margin: 1.5rem 0 3rem;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .track-pill { background: var(--navy); color: #FFFFFF; padding: 0.2rem 0.7rem; border-radius: 999px; font-size: 0.9rem; font-weight: bold; }
+    .badge { padding: 0.2rem 0.65rem; border-radius: 999px; font-size: 0.85rem; font-weight: bold; }
+    .badge.emerald { background: #EAF5F2; color: var(--emerald); border: 1px solid var(--emerald); }
+    .badge.crimson { background: #FAF0F2; color: var(--crimson); border: 1px solid var(--crimson); }
+    h3 { margin: 0.65rem 0 0.25rem; color: var(--navy); font-size: 1.4rem; }
+    .meta { margin: 0 0 0.6rem; color: #3B557A; font-size: 0.95rem; }
+    .desc, .boundary { margin: 0.45rem 0; font-size: 0.98rem; }
+    .kpi-box { background: var(--cream); border: 1px solid var(--gold); padding: 0.45rem 0.75rem; border-radius: 6px; margin: 0.7rem 0; font-size: 0.95rem; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.75rem 0; }
+    .btn { text-decoration: none; padding: 0.38rem 0.75rem; border-radius: 6px; font-size: 0.9rem; font-weight: bold; display: inline-block; }
+    .btn.primary { background: var(--navy); color: #FFFFFF; }
+    .btn.gold { background: var(--gold); color: #FFFFFF; }
+    .btn.outline { background: var(--ice); color: var(--navy); border: 1px solid var(--navy); }
+    pre.cmd {
+      background: var(--ice);
+      color: var(--navy);
+      padding: 0.65rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      overflow-x: auto;
+      margin: 0.5rem 0 0;
+    }
+    footer { text-align: center; padding: 1.5rem; color: #3B557A; border-top: 1px solid var(--border); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="kicker">Indian Institute of Technology Guwahati &middot; Outreach Education and Skilling (OES)</div>
+      <h1>CP00015: Building an AI That Cannot Lie: A Self-Verifying Multi-Agent System for Scientific Literature</h1>
+      <p class="sub">36-Credit B.Sc. (Hons.) Data Science &amp; AI Capstone Learning Portal &middot; Mentor: Arpan Nishu (Dept. of Biosciences and Bioengineering, IIT Guwahati) &middot; Outreach Education and Skilling (OES)</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="howto">
+      <strong>Day-1 Student Access (Zero External Handbooks Required):</strong> Find your track card below to (1) download your standalone <strong>150+ Page 100%-Track-Dedicated 10-Chapter Self-Learning Textbook &amp; 36-Week Objectives Monograph</strong> (PDF or editable OMML Word DOCX), (2) launch your <strong>12 track-dedicated runnable Python labs</strong> in one click on <strong>free Google Colab</strong>, (3) grab your <strong>19/19 Grade A+ 15-Day Review PPTX</strong>, or (4) copy your isolated <code>git clone -b &lt;branch&gt;</code> command.
+    </section>
+    <section class="grid">
+      
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track A1</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Asish Kumar Patra</h3>
+        <p class="meta">Branch: <code>track-a1-asish</code> &middot; Module: <code>code/src/corpus_parser.py</code></p>
+        <p class="desc">Deterministic PDF parser, Digital Object Identifier (DOI) registry, and section-aware chunker emitting PassageChunk objects</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns deterministic PDF/GROBID parsing and character-offset PassageChunk emission upstream of Track A2-I (Sandeep) and Track A2-II (Ankur).</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Span Fidelity &gt;= 99%</strong> (Character-Offset Span Fidelity)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-a1-asish/self_learning/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-a1-asish/self_learning/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a1-asish/tracks/track-a1-asish/self_learning/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-a1-asish/slides/CP00015_Track_A1_Asish_Kumar_Patra_23035010036_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-a1-asish" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-a1-asish https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track A2-I</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Sandeep</h3>
+        <p class="meta">Branch: <code>track-a2-sandeep</code> &middot; Module: <code>code/src/hybrid_retriever.py</code></p>
+        <p class="desc">Best Matching 25 (BM25) sparse index plus FAISS dense vector store fused via Reciprocal Rank Fusion (RRF) achieving Base Recall@5 &gt;= 0.88</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns Objective-1 First-Stage Hybrid Indexing (BM25 lexical + FAISS dense vectors + Reciprocal Rank Fusion candidate generation in hybrid_retriever.py); hands top-20 candidates cleanly to Ankur (Track A2-II, reranker_ablation.py) with zero code overlap.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Base Recall@5 &gt;= 0.88</strong> (Reciprocal Rank Fusion First-Stage Score)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-a2-sandeep/self_learning/CP00015_Track_A2_I_Sandeep_23035010248_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-a2-sandeep/self_learning/CP00015_Track_A2_I_Sandeep_23035010248_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a2-sandeep/tracks/track-a2-sandeep/self_learning/CP00015_Track_A2_I_Sandeep_23035010248_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-a2-sandeep/slides/CP00015_Track_A2_I_Sandeep_23035010248_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-a2-sandeep" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-a2-sandeep https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track A2-II (Obj-2)</span>
+          <span class="badge crimson">Objective-2 Non-Overlap Entry</span>
+        </div>
+        <h3>Ankur</h3>
+        <p class="meta">Branch: <code>track-a2-obj2-ankur</code> &middot; Module: <code>code/src/reranker_ablation.py</code></p>
+        <p class="desc">Pairwise Cross-Encoder neural reranker, biomedical synonym query expander, and chunk-overlap ablation engine achieving Reranked Recall@5 &gt;= 0.91 and MRR &gt;= 0.84</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Starts directly from Track A2 Objective 2 (reranker_ablation.py: Biomedical Query Expansion, Pairwise Cross-Encoder Neural Reranking, and Chunk-Overlap Sensitivity Ablations) consuming top-20 candidate fixtures so there is 0% code or task overlap with Sandeep (Track A2-I).</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Rerank Recall@5 &gt;= 0.91</strong> (Cross-Encoder Reranking Gain &amp; Mean Reciprocal Rank)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-a2-obj2-ankur/self_learning/CP00015_Track_A2_II_Ankur_23035010351_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-a2-obj2-ankur/self_learning/CP00015_Track_A2_II_Ankur_23035010351_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-a2-obj2-ankur/tracks/track-a2-obj2-ankur/self_learning/CP00015_Track_A2_II_Ankur_23035010351_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-a2-obj2-ankur/slides/CP00015_Track_A2_II_Ankur_23035010351_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-a2-obj2-ankur" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-a2-obj2-ankur https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track B</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Vineet Kumar</h3>
+        <p class="meta">Branch: <code>track-b-vineet</code> &middot; Module: <code>code/src/si_unit_normalizer.py</code></p>
+        <p class="desc">Constrained ExtractedRow validation wrapper, International System of Units (SI) concentration normalizer, and null-value enum guards (Field F1 &gt;= 0.82, Unit Error &lt; 2.0%)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Consolidates Track B deterministic International System of Units (SI) normalization, null-enum disambiguation, and Outlines/QLoRA ExtractedRow contract QA between Track A2 and Track C1.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Unit Error &lt; 2%, F1 &gt;= 0.82</strong> (Deterministic Unit Error Rate &amp; Constrained Field F1)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-b-vineet/self_learning/CP00015_Track_B_Vineet_Kumar_23035010416_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-b-vineet/self_learning/CP00015_Track_B_Vineet_Kumar_23035010416_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-b-vineet/tracks/track-b-vineet/self_learning/CP00015_Track_B_Vineet_Kumar_23035010416_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-b-vineet/slides/CP00015_Track_B_Vineet_Kumar_23035010416_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-b-vineet" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-b-vineet https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track C1</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Akash Chauhan</h3>
+        <p class="meta">Branch: <code>track-c1-akash</code> &middot; Module: <code>code/src/nli_verifier.py</code></p>
+        <p class="desc">Context-isolated DeBERTa-v3 Natural Language Inference (NLI) field checker &amp; hard deletion veto enforcing 0.0% fabrication rate</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns context-isolated sentence entailment scoring and hard-deletion veto gate between Track B and Track D1-I/D1-II.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>0.0% Fabrication</strong> (Context-Isolated Entailment Gate &amp; Fabrication Rate)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-c1-akash/self_learning/CP00015_Track_C1_Akash_Chauhan_23035010563_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-c1-akash/self_learning/CP00015_Track_C1_Akash_Chauhan_23035010563_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-c1-akash/tracks/track-c1-akash/self_learning/CP00015_Track_C1_Akash_Chauhan_23035010563_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-c1-akash/slides/CP00015_Track_C1_Akash_Chauhan_23035010563_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-c1-akash" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-c1-akash https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track C2</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Arpit Raj</h3>
+        <p class="meta">Branch: <code>track-c2-arpit</code> &middot; Module: <code>code/src/adversarial_corruptor.py</code></p>
+        <p class="desc">Seeded synthetic corruption benchmark (600+ unit swaps, fabricated DOIs, negated outcomes) measuring &gt;= 92% interception rate</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns seeded synthetic perturbation benchmarks (seed=2026) stress-testing Track C1 verification gates.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Interception &gt;= 92%</strong> (Adversarial Corruption Interception Rate)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-c2-arpit/self_learning/CP00015_Track_C2_Arpit_Raj_23035010680_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-c2-arpit/self_learning/CP00015_Track_C2_Arpit_Raj_23035010680_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-c2-arpit/tracks/track-c2-arpit/self_learning/CP00015_Track_C2_Arpit_Raj_23035010680_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-c2-arpit/slides/CP00015_Track_C2_Arpit_Raj_23035010680_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-c2-arpit" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-c2-arpit https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track D1-I</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Sagar Pundir</h3>
+        <p class="meta">Branch: <code>track-d1-sagar</code> &middot; Module: <code>code/src/evidence_synthesizer.py</code></p>
+        <p class="desc">Survivors-only SQLite evidence ledger, append-only SHA-256 hash chain, and CSV-cell-to-PDF-byte lineage verifier (100% SHA-256 Lineage)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns Objective-1 Survivors-Only SQLite ACID Persistence, Append-Only SHA-256 Provenance Hash Chains, and CSV/BibTeX Lineage Export (evidence_synthesizer.py); pairs cleanly with Nitin Kushwah (Track D1-II, conflict_resolver.py) with zero overlap.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>100% SHA-256 Lineage</strong> (Cryptographic Ledger Integrity &amp; Zero-Leak Persistence)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-d1-sagar/self_learning/CP00015_Track_D1_I_Sagar_Pundir_23035010935_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-d1-sagar/self_learning/CP00015_Track_D1_I_Sagar_Pundir_23035010935_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d1-sagar/tracks/track-d1-sagar/self_learning/CP00015_Track_D1_I_Sagar_Pundir_23035010935_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-d1-sagar/slides/CP00015_Track_D1_I_Sagar_Pundir_23035010935_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-d1-sagar" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-d1-sagar https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track D1-II (Obj-2)</span>
+          <span class="badge crimson">Objective-2 Non-Overlap Entry</span>
+        </div>
+        <h3>Nitin Kushwah</h3>
+        <p class="meta">Branch: <code>track-d1-obj2-nitin</code> &middot; Module: <code>code/src/conflict_resolver.py</code></p>
+        <p class="desc">Cross-study quantitative contradiction detector, molar dose-spread discrepancy scorer, and assay-stratified conflict reconciler achieving Conflict Detection F1 &gt;= 0.90</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Starts directly from Track D1 Objective 2 (conflict_resolver.py: Cross-Study Outcome Polarity Contradiction Detection, Normalized Dose-Spread Discrepancy Scoring, and Assay-Context Stratification) over EvidenceRecord tuples so there is 0% overlap with Sagar Pundir (Track D1-I).</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Conflict F1 &gt;= 0.90</strong> (Cross-Study Contradiction F1 &amp; Dose-Spread Ratio)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-d1-obj2-nitin/self_learning/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-d1-obj2-nitin/self_learning/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d1-obj2-nitin/tracks/track-d1-obj2-nitin/self_learning/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-d1-obj2-nitin/slides/CP00015_Track_D1_II_Nitin_Kushwah_23035010381_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-d1-obj2-nitin" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-d1-obj2-nitin https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track D2</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Ujjwal Gupta</h3>
+        <p class="meta">Branch: <code>track-d2-ujjwal</code> &middot; Module: <code>code/src/benchmark_evaluator.py</code></p>
+        <p class="desc">Three-baseline evaluation suite (Keyword, Unverified LLM, Vanilla RAG) and exact McNemar significance testing</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns three-baseline comparison wrappers, paired bootstrap intervals, and McNemar significance testing across the full CP00015 pipeline.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>McNemar p &lt; 0.01</strong> (Paired McNemar Chi-Squared Significance)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-d2-ujjwal/self_learning/CP00015_Track_D2_Ujjwal_Gupta_23035011036_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-d2-ujjwal/self_learning/CP00015_Track_D2_Ujjwal_Gupta_23035011036_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d2-ujjwal/tracks/track-d2-ujjwal/self_learning/CP00015_Track_D2_Ujjwal_Gupta_23035011036_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-d2-ujjwal/slides/CP00015_Track_D2_Ujjwal_Gupta_23035011036_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-d2-ujjwal" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-d2-ujjwal https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track D3</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Shivanya Rathaur</h3>
+        <p class="meta">Branch: <code>track-d3-shivanya</code> &middot; Module: <code>code/src/audit_ui_kappa.py</code></p>
+        <p class="desc">Inter-annotator Cohen&#x27;s kappa scorer (kappa &gt;= 0.75), JSON Lines (JSONL) audit trail, and source-highlight inspection interface</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns inter-annotator Cohen&#x27;s kappa reconciliation, append-only JSONL audit logs, and Streamlit span/conflict visualization dashboard.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Cohen Kappa &gt;= 0.75</strong> (Chance-Corrected Inter-Annotator Agreement)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-d3-shivanya/self_learning/CP00015_Track_D3_Shivanya_Rathaur_23035010418_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-d3-shivanya/self_learning/CP00015_Track_D3_Shivanya_Rathaur_23035010418_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/blob/track-d3-shivanya/tracks/track-d3-shivanya/self_learning/CP00015_Track_D3_Shivanya_Rathaur_23035010418_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-d3-shivanya/slides/CP00015_Track_D3_Shivanya_Rathaur_23035010418_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System/tree/track-d3-shivanya" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-d3-shivanya https://github.com/Arpan-Nishu/CP00015-Verifiable-Multi-Agent-Lit-System.git
+cd CP00015-Verifiable-Multi-Agent-Lit-System/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+    </section>
+  </main>
+  <footer>
+    Outreach Education and Skilling (OES) &middot; Indian Institute of Technology Guwahati &ndash; 781039, Assam, India &middot; Contact Mentor: n.arpan@iitg.ac.in
+  </footer>
+</body>
+</html>
