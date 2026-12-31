@@ -1,8 +1,8 @@
-"""Baseline Constrained Extractor Contract module (qlora_extractor) for IITG OES Capstone CP00015.
+"""Track implementation starter module (qlora_extractor) for IITG OES Capstone CP00015.
 
-Maintainer: Vineet Kumar (23035010416, vineet0416@op.iitg.ac.in) & Mentor Baseline Contract (Arpan Nishu)
-Track: Track B: Constrained Extraction & SI Unit QA Lead
-Branch: track-b-vineet
+Maintainer: Shreya Chhabra (23035010282, c.shreya@op.iitg.ac.in)
+Track: Track B1: Constrained QLoRA Extraction Lead
+Branch: track-b1-shreya
 """
 
 from pathlib import Path
@@ -24,14 +24,14 @@ from interfaces import (  # noqa: E402
 
 
 def run_track_step(payload: Dict[str, Any] = None) -> Dict[str, Any]:
-    """Execute deterministic Week-1 starter pipeline check for Track B1: Fine-Tuning Lead."""
+    """Execute deterministic Week-1 starter pipeline check for Track B1: Constrained QLoRA Extraction Lead."""
     chunk, rows, verdicts = make_mock_pipeline_fixture()
     survivors, deleted = apply_verifier_gate(rows, verdicts)
     return {
         "cohort": "CP00015",
-        "student": "Vineet Kumar",
-        "roll_no": "23035010416",
-        "track": "Track B: Constrained Extraction & SI Unit QA Lead",
+        "student": "Shreya Chhabra",
+        "roll_no": "23035010282",
+        "track": "Track B1: Constrained QLoRA Extraction Lead",
         "module": "qlora_extractor",
         "sample_chunk_id": chunk.chunk_id,
         "sample_chunk_chars": len(chunk.text),

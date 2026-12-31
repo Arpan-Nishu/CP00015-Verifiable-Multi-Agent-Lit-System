@@ -7,6 +7,8 @@
 /tracks/track-a2-sandeep/ # Sandeep (23035010248)
 /code/src/reranker_ablation.py # Ankur (23035010351)
 /tracks/track-a2-obj2-ankur/ # Ankur (23035010351)
+/code/src/qlora_extractor.py # Shreya Chhabra (23035010282)
+/tracks/track-b1-shreya/ # Shreya Chhabra (23035010282)
 /code/src/si_unit_normalizer.py # Vineet Kumar (23035010416)
 /tracks/track-b-vineet/ # Vineet Kumar (23035010416)
 /code/src/nli_verifier.py # Akash Chauhan (23035010563)
