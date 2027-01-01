@@ -1,0 +1,13 @@
+paper,order,chunks,exact,fidelity,wilson_lower95,sections
+PMC10264675,stream,33,33,1.0,0.89572657,"{""Conclusion"": 1, ""Discussion"": 8, ""Introduction"": 7, ""Methods"": 8, ""Results"": 9}"
+PMC10264675,banner,33,33,1.0,0.89572657,"{""Conclusion"": 1, ""Discussion"": 8, ""Introduction"": 7, ""Methods"": 8, ""Results"": 9}"
+PMC10808767,stream,54,54,1.0,0.93358413,"{""Conclusion"": 5, ""Discussion"": 8, ""Introduction"": 3, ""ReviewBody"": 38}"
+PMC10808767,banner,54,54,1.0,0.93358413,"{""Conclusion"": 5, ""Discussion"": 8, ""Introduction"": 3, ""ReviewBody"": 38}"
+PMC11136810,stream,67,67,1.0,0.94577198,"{""Abstract"": 3, ""Conclusion"": 2, ""Introduction"": 7, ""Methods"": 2, ""ReviewBody"": 53}"
+PMC11136810,banner,67,67,1.0,0.94577198,"{""Abstract"": 3, ""Conclusion"": 2, ""Introduction"": 7, ""Methods"": 2, ""ReviewBody"": 53}"
+PMC12030625,stream,44,44,1.0,0.91970168,"{""Abstract"": 3, ""Conclusion"": 5, ""Discussion"": 15, ""Introduction"": 8, ""Methods"": 10, ""Results"": 3}"
+PMC12030625,banner,44,44,1.0,0.91970168,"{""Abstract"": 3, ""Conclusion"": 5, ""Discussion"": 15, ""Introduction"": 8, ""Methods"": 10, ""Results"": 3}"
+PMC12662462,stream,45,45,1.0,0.92134574,"{""Abstract"": 4, ""Conclusion"": 1, ""Discussion"": 15, ""Introduction"": 7, ""Methods"": 9, ""Results"": 9}"
+PMC12662462,banner,45,45,1.0,0.92134574,"{""Abstract"": 4, ""Conclusion"": 1, ""Discussion"": 15, ""Introduction"": 7, ""Methods"": 9, ""Results"": 9}"
+PMC12832973,stream,36,36,1.0,0.90357817,"{""Conclusion"": 1, ""Discussion"": 10, ""Introduction"": 6, ""Methods"": 6, ""Results"": 13}"
+PMC12832973,banner,36,36,1.0,0.90357817,"{""Conclusion"": 1, ""Discussion"": 10, ""Introduction"": 6, ""Methods"": 6, ""Results"": 13}"
