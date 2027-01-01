@@ -1,0 +1,2 @@
+python -X utf8 -m pytest -q --disable-socket code/tests
+108 passed in 0.90s

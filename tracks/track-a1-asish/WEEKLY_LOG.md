@@ -22,3 +22,9 @@
 | Sprint 16 (Phase III) | Weeks 31–32 | `[commit]` | `[N / N]` | `[metric vs Span Fidelity >= 99%]` | `[sample_id -> test added]` |
 | Sprint 17 (Phase III) | Weeks 33–34 | `[commit]` | `[N / N]` | `[metric vs Span Fidelity >= 99%]` | `[sample_id -> test added]` |
 | Sprint 18 (Phase III) | Weeks 35–36 | `[commit]` | `[N / N]` | `[metric vs Span Fidelity >= 99%]` | `[sample_id -> test added]` |
+
+## Engineering milestone · 2027-01-01
+
+Commit `f97d94c614dfc4e1c696e055147166625e960af3` · 108/108 offline tests passed · seed 2026
+
+Span fidelity was 279/279 on the pilot and 2,327/2,327 overall against the 99% target. The 50 ms target remains open. Contact screening flagged PMC10256327_C0006 for review. See [measurements](engineering/evidence-f97d94c/README.md).
