@@ -1,0 +1,148 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{caption}
+
+% Royal Academic Palette (strictly zero #000000 pure black)
+\definecolor{iitgnavy}{HTML}{1B365D}
+\definecolor{docink}{HTML}{183153}
+\definecolor{iitgcrimson}{HTML}{8A2438}
+\definecolor{iitgemerald}{HTML}{0D7468}
+\definecolor{iitggold}{HTML}{B87C18}
+\definecolor{iitgmuted}{HTML}{4A5D73}
+
+\color{docink}
+\doublespacing
+\setlength{\arrayrulewidth}{0.6pt}
+\arrayrulecolor{iitgnavy}
+\renewcommand{\arraystretch}{1.30}
+
+\titleformat{\section}{\fontsize{16}{20}\selectfont\bfseries\upshape\color{iitgnavy}}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\fontsize{14}{18}\selectfont\bfseries\upshape\color{iitgemerald}}{\thesubsection}{0.6em}{}
+\captionsetup{font={normalsize,bf},labelfont={bf,color=iitgnavy},textfont={color=docink},labelsep=colon}
+
+\begin{document}
+\fontsize{14}{28}\selectfont
+
+% ==================== PAGE 1: DEDICATED IITG COVER PAGE ====================
+\begin{titlepage}
+\begin{singlespacing}
+\centering
+\vspace*{0.1cm}
+\IfFileExists{../IIT_Guwahati_Logo.png}{\includegraphics[width=3.0cm]{../IIT_Guwahati_Logo.png}\\[0.4cm]}{}
+{\fontsize{16}{20}\selectfont\bfseries\color{iitgnavy} INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI}\\[0.2cm]
+{\fontsize{14}{18}\selectfont\bfseries\color{iitgemerald} Mehta Family School of Data Science and Artificial Intelligence}\\[0.15cm]
+{\fontsize{13}{17}\selectfont\color{iitgmuted} BSc (Hons.) in Data Science and Artificial Intelligence -- Outreach Education and Skilling (OES)}\\[0.5cm]
+\textcolor{iitggold}{\rule{0.82\textwidth}{1.2pt}}\\[0.7cm]
+
+{\fontsize{18}{23}\selectfont\bfseries\color{iitgnavy} [REPLACE WITH YOUR FULL CAPSTONE REPORT TITLE]}\\[0.45cm]
+{\fontsize{14}{18}\selectfont\bfseries\color{iitgcrimson} Phase [I / II / III] Technical Submission Report \quad|\quad Cohort [CP00015 / CP00019]}\\[0.9cm]
+
+{\itshape\color{iitgmuted} Submitted by}\\[0.2cm]
+{\fontsize{16}{20}\selectfont\bfseries [Your Full Name]}\\[0.15cm]
+Roll Number: [2303501XXXX] \quad|\quad Email: \texttt{[your.email@op.iitg.ac.in]}\\[0.15cm]
+Assigned Track: [Track XX] \quad|\quad Owned Module: \texttt{code/src/[your\_module.py]}\\[0.9cm]
+
+{\itshape\color{iitgmuted} Under the Mentorship of}\\[0.2cm]
+{\fontsize{15}{19}\selectfont\bfseries\color{iitgnavy} Arpan Nishu}\\[0.15cm]
+Ph.D. Scholar (Roll No. 246106004), Department of Biosciences and Bioengineering\\[0.12cm]
+Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India (\texttt{n.arpan@iitg.ac.in})\\[0.9cm]
+
+{\bfseries\color{iitgnavy} Submission Date: [Day Month Year] \quad|\quad Git Branch: \texttt{[track-xx-name]}}
+\end{singlespacing}
+\end{titlepage}
+
+% ==================== PAGE 2: ABSTRACT & ABBREVIATIONS ====================
+\section*{Abstract}
+[Write a concise 180--250 word abstract stating: (1) the exact failure mode solved by your track in Cohort CP00015 or CP00019; (2) your owned Python module and governing mathematical method; (3) the dataset size and random seed (\texttt{seed = 2026}); (4) your verified headline metric against the locked exit target; and (5) honest scope and next-phase integration.]
+
+\noindent{\bfseries\color{iitgnavy} Index Terms:} [Keyword 1], [Keyword 2], [Keyword 3], [Keyword 4], [Keyword 5].
+
+\section*{List of Abbreviations}
+\begin{table}[h!]
+\centering
+\caption{Alphabetical list of abbreviations expanded in full before first use.}
+\label{tab:abbrev}
+\begin{tabular}{|l|p{10.8cm}|}
+\hline
+\textbf{Abbreviation} & \textbf{Full Plain-English Expansion} \\
+\hline\hline
+AI & Artificial Intelligence \\ \hline
+DS\&AI & Data Science and Artificial Intelligence \\ \hline
+IITG & Indian Institute of Technology Guwahati \\ \hline
+JSONL & JavaScript Object Notation Lines \\ \hline
+OES & Outreach Education and Skilling \\ \hline
+SHA-256 & Secure Hash Algorithm 256-bit \\ \hline
+{[Add Yours]} & {[Expand every abbreviation used in your track]} \\ \hline
+\end{tabular}
+\end{table}
+
+\clearpage
+
+% ==================== BODY SECTIONS ====================
+\section{Introduction and Non-Overlap Track Scope}
+[Introduce the cohort objective and explain the exact scientific or engineering gap your module addresses. Cite Table~\ref{tab:abbrev} for abbreviations and Table~\ref{tab:contract} for your locked module boundary.]
+
+\begin{table}[h!]
+\centering
+\caption{Individual module ownership, data contracts, and locked exit target.}
+\label{tab:contract}
+\begin{tabular}{|p{4.6cm}|p{10.2cm}|}
+\hline
+\textbf{Contract Dimension} & \textbf{Locked Specification} \\
+\hline\hline
+Cohort \& Track & [CP00015 / CP00019] -- [Track Code \& Role] \\ \hline
+Owned Module \& Branch & \texttt{code/src/[your\_module.py]} on \texttt{[track-xx-name]} \\ \hline
+Upstream Input Contract & [Exact input schema received from Track X] \\ \hline
+Downstream Output Contract & [Exact output schema handed to Track Y] \\ \hline
+Primary Exit Target & [Exact numeric threshold from your Charter] \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Mathematical Formulation and System Architecture}
+\subsection{Governing Closed-Form Equation and Worked Check}
+State the exact equation with primary citation, complete plain-English symbol definitions, and a concrete numerical worked example verifying your exit threshold:
+\begin{equation}
+\label{eq:primary}
+\mathrm{Metric}(x) = \text{[Insert exact closed-form mathematical formula here]}
+\end{equation}
+where $x$ denotes [plain-English definition and unit]. \textbf{Worked example:} Substituting [pilot numbers] into Eq.~\eqref{eq:primary} yields [exact output], passing the locked threshold.
+
+\subsection{Architecture and Data Flow}
+[Insert a 300-DPI white-background architecture diagram as Figure~1, cite it in prose, and include a standalone \textbf{Figure explanation:} paragraph directly below the caption.]
+
+\section{Implementation, Evaluation, and Ablation Results}
+Describe your implementation in \texttt{code/src/[your\_module.py]}, automated \texttt{pytest} suite, deterministic \texttt{seed = 2026}, and baseline comparisons summarized in Table~\ref{tab:results}.
+
+\begin{table}[h!]
+\centering
+\caption{Quantitative comparison against baselines and ablated variants (\texttt{seed = 2026}).}
+\label{tab:results}
+\begin{tabular}{|p{4.0cm}|p{2.8cm}|p{2.6cm}|p{2.0cm}|p{2.6cm}|}
+\hline
+\textbf{Method / Variant} & \textbf{Primary Metric} & \textbf{Secondary} & \textbf{Runtime} & \textbf{Status} \\
+\hline\hline
+Baseline 1 & [Value $\pm$ SD] & [Value] & [ms] & Below Target \\ \hline
+Baseline 2 & [Value $\pm$ SD] & [Value] & [ms] & Below Target \\ \hline
+\textbf{Proposed Module} & \textbf{[Value $\pm$ SD]} & \textbf{[Value]} & \textbf{[ms]} & \textbf{PASS} \\ \hline
+Ablated Variant & [Value $\pm$ SD] & [Value] & [ms] & Drop Observed \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Error Analysis, Limitations, and Integrity Declaration}
+Document your top failure cases, mitigation applied, honest scope boundaries, and affirm that every number in this report is reproducibly generated from your assigned Git branch with zero fabricated results or data leakage.
+
+\begin{thebibliography}{9}
+\bibitem{ref1} Author, A. et al. (Year). \emph{Primary algorithm or methodology reference}. Journal/Conference, Vol(Issue), pp--pp.
+\bibitem{ref2} Author, B. et al. (Year). \emph{Primary evaluation metric or statistical test reference}. Venue, Vol(Issue), pp--pp.
+\end{thebibliography}
+
+\end{document}
