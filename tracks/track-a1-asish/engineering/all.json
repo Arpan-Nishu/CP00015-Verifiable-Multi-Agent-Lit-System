@@ -1,0 +1,310 @@
+[
+  {
+    "id": "PMC13397938",
+    "doi": "10.3389/fphar.2026.1664766",
+    "sha256": "b8aa85e74b0ddb1b2a7fb96909b96bcac6b776ff77aa18150609cdcfd1c6eb33",
+    "license": "cc by",
+    "split": "independent_dev_4"
+  },
+  {
+    "id": "PMC13911572",
+    "doi": "10.3389/fimmu.2026.2021981",
+    "sha256": "70b7a4dceadc8bc22b51488ffd1f28a29d663676def68ce7b5c253f6aa7eb6b3",
+    "license": "cc by",
+    "split": "independent_dev_4"
+  },
+  {
+    "id": "PMC12575333",
+    "doi": "10.3389/fphar.2025.1651763",
+    "sha256": "8d81b2ba1b05f4a273373d0496d7112253abc3f179ec8ec401ba42a37db4c0e4",
+    "license": "cc by",
+    "split": "independent_dev_4"
+  },
+  {
+    "id": "PMC12094977",
+    "doi": "10.3389/fimmu.2025.1501019",
+    "sha256": "ccd75615773f27939bab32bcbd861646190cfaa93a13c60dfd5c41d2e3cb0795",
+    "license": "cc by",
+    "split": "independent_dev_4"
+  },
+  {
+    "id": "PMC10400780",
+    "doi": "10.3389/fphar.2023.1230293",
+    "sha256": "77143ad6c05b667080263186ec7483648645116e11effa70f4a9b455e8a57470",
+    "license": "cc-by",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC10938599",
+    "doi": "10.3389/fphar.2024.1369337",
+    "sha256": "226cbf6e71a898a2805bd03ad96496467f4c3f2509504784c7888d77fd4f85fc",
+    "license": "cc-by",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC11079323",
+    "doi": "10.1016/j.heliyon.2024.e30555",
+    "sha256": "ded2550cc6f7cbed3b141e197202463f40cfac1ecc6f345c8136d60e775aef6d",
+    "license": "cc-by",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC5950530",
+    "doi": "10.3892/ol.2018.8394",
+    "sha256": "94556e91ac3346756fd3a57453b123a4be2139e3ed05f8e58d473c585bc83714",
+    "license": "cc-by",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC8506213",
+    "doi": "10.3389/fphys.2021.735247",
+    "sha256": "cb0e5a2408451bf40f64ab4564b390894d1e09132195fadba5779cc1cde44464",
+    "license": "cc-by",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC9950669",
+    "doi": "10.1302/2046-3758.122.bjr-2022-0269.r1",
+    "sha256": "0cee6e626d4228b62594b0b20e9b7e7f758068e820ce2c7639d8d9964b9ab24b",
+    "license": "cc-by-nc-nd",
+    "split": "pilot_gemini_6"
+  },
+  {
+    "id": "PMC10264675",
+    "doi": "10.3389/fimmu.2023.1121655",
+    "sha256": "77320306ab4484df3c415db26a7fd78d2c6b9d1ebce6810a09f38e9972bb2ef8",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC10808767",
+    "doi": "10.3389/fmed.2023.1288591",
+    "sha256": "9257849f0f1d9f5856ae5c8cad9123e79d2a98a8ee8b0eec7755020c508b8ec1",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC11136810",
+    "doi": "10.1007/s10787-024-01445-8",
+    "sha256": "d21182c44d0ca21018a686d5211d56dad2ed3991e973995d9772f559ff00697d",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12030625",
+    "doi": "10.3390/ph18040480",
+    "sha256": "e60be939610782c05379bc58be0427b37215df92ebba001f6d81c3088417ba41",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12662462",
+    "doi": "10.1097/md.0000000000046177",
+    "sha256": "e9d8a5d87c5f7323ffe864b45e66041a836419e4728f0e70bf6b68a77442f82a",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12832973",
+    "doi": "10.3389/fimmu.2025.1726157",
+    "sha256": "1de82bc41eef33938bf05bcc88c5ddf768e14da7a03f597dff4911ae123dc9c7",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC13610900",
+    "doi": "10.3390/pharmaceutics18091105",
+    "sha256": "6644969fda0a60c69444b3637e6ee8e30a6dc9023c52063cf337354f27ce8351",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13815927",
+    "doi": "10.5812/ijpr-171440",
+    "sha256": "3d3ef9fedc003ca36c30eaf4a8f5e806644e4a8b5b00a56c18cb19e2140527f9",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC12907827",
+    "doi": "10.3389/fmed.2026.1728162",
+    "sha256": "984e6aab4e00a20d54eac700e4f3b25386940db0b8dcd560b2d256a0a77d64ed",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13705495",
+    "doi": "10.3390/ijms27209150",
+    "sha256": "3874a1b697d7b347a9f47b835188fd6723afedf5a5df12f5af5aeb4d396d6a6b",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13269064",
+    "doi": "10.3389/fimmu.2026.1746043",
+    "sha256": "29f273442d2f02b3fd10a361c10cd012fc563741d2035e0c78fa31dbf9491c37",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13350031",
+    "doi": "10.3389/fcell.2026.1797496",
+    "sha256": "5bfda30af0e8b6b66bd655871a75105d8b85399abd1b35b7d0941cee7edd01e6",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13841762",
+    "doi": "10.3389/fphar.2026.1968880",
+    "sha256": "eddda1ae5e4e324fedca41cdd9739d5d969a0480a71fee973e98d9761752a0c0",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC13806280",
+    "doi": "10.3390/molecules31224121",
+    "sha256": "4903d1823772ff4f3dc80827fe41813c78f159d4dde41e3e4e656f3f9ede8ac1",
+    "license": "cc by",
+    "split": "untouched_holdout_8"
+  },
+  {
+    "id": "PMC7738090",
+    "doi": "10.1097/md.0000000000023479",
+    "sha256": "f172030649ad67b5c19b1c88b5bc4826321880a767ce5cd11a28d6478fd67161",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC7318442",
+    "doi": "10.1186/s12906-020-02978-5",
+    "sha256": "483bcf424de04d6eddcc0a367a0da47ba78f02ffbee60fb14f7f83f7817b2eb6",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC7106741",
+    "doi": "10.1186/s12906-020-02894-8",
+    "sha256": "ff49dcf5814242a420c60e8edab72becaeae7c353612f11ef4b112c56f69878e",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC6995542",
+    "doi": "10.3390/biom9120795",
+    "sha256": "217ce667db3b28f854ea98c3cc0cb26bba2abf27b2f0335c5562e1bf77a4c516",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC7498571",
+    "doi": "10.3389/fmed.2020.00484",
+    "sha256": "cdb76f88e8b7ff2f1640b895239008a1077a751ecf6eb29e07a0d2c8514b9164",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC6937870",
+    "doi": "10.1186/s13063-019-4005-0",
+    "sha256": "ed74f59faf57312dd7b2fdff5a58a02c09b109658b3ce9aaf92e1f4d47bb32cc",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC6073415",
+    "doi": "10.3390/nu10070908",
+    "sha256": "b4a0b2a16a819a27a98beec06946aa79f8dae2757439142a2ed898313f5fa147",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC4696817",
+    "doi": "10.1371/journal.pone.0145539",
+    "sha256": "c511952837b4c70fad40ff56b3c0ecff403ed11716ddce279d0fdd6befc6ea27",
+    "license": "cc by",
+    "split": "Regression"
+  },
+  {
+    "id": "PMC8830828",
+    "doi": "10.1097/md.0000000000028819",
+    "sha256": "d10c6f58c6883a3e90554b31f0ed31eac9f0edf99533bb781eb0ccb912e232ab",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC9208441",
+    "doi": "10.1080/21655979.2022.2066760",
+    "sha256": "ffcc83debbb542215f1822ce6587a70871aadbd4ee073086f1a4ad1066319d88",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC7693010",
+    "doi": "10.3390/medicines7110067",
+    "sha256": "33f2306dcfd8bc0885cf531dcdf46e5aaa70273ef50d6949e40b6a67002a1f83",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC10256327",
+    "doi": "10.1097/md.0000000000033903",
+    "sha256": "16aede0bb97560b5042131f35fab38dc7f4ea1e31ce1db72d96eba6e72d28f0f",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC8008143",
+    "doi": "10.3389/fphar.2021.626342",
+    "sha256": "a6e529bc16280b7658f5899db279d512f3c9ced536e65c85f541b285fcff6373",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC9431954",
+    "doi": "10.3389/fphar.2022.895717",
+    "sha256": "c373b04ea8e1ba696c56ddd1c765aaa24f02bf217551321e963cc0b891ace4aa",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC8329330",
+    "doi": "10.3389/fmed.2021.683211",
+    "sha256": "d23482c31e27c92b001559d3b1483f5b864d566a56fd1e2cf027283818469e26",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC8065689",
+    "doi": "10.3390/ph14040309",
+    "sha256": "de326ab0396e718154d7594d1808fa492a6617f1fc5a1678ac06699f102d073a",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC9273410",
+    "doi": "10.1155/2022/2836128",
+    "sha256": "087e73db879444d939a989d63527c9a33a9c474f1012fb8ebab1ee2ee244eac5",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC7206865",
+    "doi": "10.1155/2020/7531967",
+    "sha256": "2dfc888a8092879a39a116ed817f5f84e1ed8a4ad0f43f99b2eb0d07aca25611",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC7064546",
+    "doi": "10.3389/fphar.2020.00169",
+    "sha256": "a29e6e8cb1d07b1dd6601772b67aa57a06e4924d50ccb41e4dbd88a9f1643ae9",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  },
+  {
+    "id": "PMC7248927",
+    "doi": "10.3390/molecules25092255",
+    "sha256": "02bb9a6afa403bfb5409d7d311d4b01da050e62fdf1e837f3b057a07afc7e778",
+    "license": "cc by",
+    "split": "Frozen evaluation"
+  }
+]

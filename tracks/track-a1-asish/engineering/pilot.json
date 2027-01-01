@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PMC10264675",
+    "doi": "10.3389/fimmu.2023.1121655",
+    "sha256": "77320306ab4484df3c415db26a7fd78d2c6b9d1ebce6810a09f38e9972bb2ef8",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC10808767",
+    "doi": "10.3389/fmed.2023.1288591",
+    "sha256": "9257849f0f1d9f5856ae5c8cad9123e79d2a98a8ee8b0eec7755020c508b8ec1",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC11136810",
+    "doi": "10.1007/s10787-024-01445-8",
+    "sha256": "d21182c44d0ca21018a686d5211d56dad2ed3991e973995d9772f559ff00697d",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12030625",
+    "doi": "10.3390/ph18040480",
+    "sha256": "e60be939610782c05379bc58be0427b37215df92ebba001f6d81c3088417ba41",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12662462",
+    "doi": "10.1097/md.0000000000046177",
+    "sha256": "e9d8a5d87c5f7323ffe864b45e66041a836419e4728f0e70bf6b68a77442f82a",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  },
+  {
+    "id": "PMC12832973",
+    "doi": "10.3389/fimmu.2025.1726157",
+    "sha256": "1de82bc41eef33938bf05bcc88c5ddf768e14da7a03f597dff4911ae123dc9c7",
+    "license": "cc by",
+    "split": "pilot_gpt_6"
+  }
+]
