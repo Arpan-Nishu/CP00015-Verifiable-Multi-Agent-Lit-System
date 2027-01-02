@@ -1,0 +1,24 @@
+paper,page,probe,category,finding
+PMC10264675,3,a0-1,prose,Body text preserved
+PMC10264675,3,a0-2,heading,Body text preserved
+PMC10264675,4,b0-3,diagram,Image label absent from text
+PMC10264675,4,b0-4,prose,Body text preserved
+PMC10808767,3,a1-5,diagram,Image label absent from text
+PMC10808767,3,a1-6,diagram,Image label absent from text
+PMC10808767,4,b1-7,caption,Float correctly separated
+PMC10808767,4,b1-8,table,Phrase reused in unrelated context
+PMC11136810,3,a2-9,diagram,Image label absent from text
+PMC11136810,3,a2-10,diagram,Image label absent from text
+PMC11136810,4,b2-11,heading,Body text preserved
+PMC11136810,4,b2-12,prose,Body text preserved
+PMC12030625,3,a3-13,prose,Body text preserved
+PMC12030625,3,a3-14,prose,Body text preserved
+PMC12030625,4,b3-15,caption,Float correctly separated
+PMC12030625,4,b3-16,table,Float correctly separated
+PMC12662462,3,a4-17,caption,Float correctly separated
+PMC12662462,3,a4-18,table,Phrase reused in unrelated context
+PMC12662462,4,b4-19,prose,Body text preserved
+PMC12662462,4,b4-20,prose,Body text preserved
+PMC12832973,3,a5-21,prose,Body text preserved
+PMC12832973,3,a5-22,prose,Body text preserved
+PMC12832973,4,b5-23,diagram,Image label absent from text
