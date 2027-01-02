@@ -674,7 +674,9 @@ def detect_special_table_region(
                 for r in lines
                 if rot_y_min <= r[1] and r[3] <= rot_y_max
                 and ((r[3] - r[1]) > (r[2] - r[0]) or (r[2] - r[0]) < 0.25 * width)
-                and not _IMRAD_STOP_RE.match(r[4].strip().rstrip(":"))
+                and (not _IMRAD_STOP_RE.match(r[4].strip().rstrip(":"))
+                     or (r[4].strip().rstrip(":").casefold() == "references"
+                         and (r[3] - r[1]) > 1.8 * max(1.0, r[2] - r[0])))
             ]
             if len(rotated_band) >= 15:
                 return rotated_band
@@ -720,6 +722,21 @@ def detect_special_table_region(
             is_small_font_cell = cand[5] <= body_font_size * 0.94
             is_narrow_cell = len(txt_c) < 44 and line_w < 0.36 * width
             is_caption_cont = (cand[1] - seed[1]) < 32.0 and (is_small_font_cell or siblings == 0)
+
+            # Synchronized body columns can look like two table cells. Require
+            # a separated pair of long lines over two consecutive baselines.
+            if (same_row_clusters >= 2 and not is_single_col_table and siblings == 1
+                    and y_gap >= 1.5 * body_font_size and line_w >= 0.36 * width):
+                def paired_prose(y: float) -> bool:
+                    row = ordered_below[bisect_left(ys, y - 2.5):bisect_right(ys, y + 2.5)]
+                    return (len(row) == 2 and min(r[0] for r in row) < width * 0.25
+                            and max(r[0] for r in row) >= width * 0.49
+                            and all(r[2] - r[0] >= width * 0.36 and len(r[4]) >= 42
+                                    and r[5] >= body_font_size * 0.97 for r in row))
+                nxt = bisect_right(ys, cand[1] + 2.5)
+                if (nxt < len(ys) and ys[nxt] - cand[1] <= 1.9 * body_font_size
+                        and paired_prose(cand[1]) and paired_prose(ys[nxt])):
+                    break
 
             # Full/column-width body-font prose without horizontal table siblings signals end of table
             is_body_prose = cand[5] >= body_font_size * 0.975 and line_w >= 0.36 * width and siblings == 0

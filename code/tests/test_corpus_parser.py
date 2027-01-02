@@ -1003,3 +1003,28 @@ def test_pilot_hash_guard(tmp_path):
     (tmp_path / 'PMC10264675.pdf').write_bytes(b'wrong')
     with pytest.raises(ValueError, match='hash mismatch'):
         cp.main(['--pilot', '--papers', str(tmp_path), '--out', str(tmp_path / 'result')])
+
+
+def test_aligned_prose_below_table_is_not_a_pair_of_cells():
+    table = [(49, 76, 250, 85, "TABLE 1  Study groups", 7)]
+    for y in (96, 110, 124):
+        table.extend((x, y, x + 70, y + 9, "Group", 7) for x in (50, 180, 310, 450))
+    prose = [(x, y, x + 243, y + 12, "The next sentence continues across the page break.", 9)
+             for y in (158, 170) for x in (50, 305)]
+    assert set(cp.detect_special_table_region(table + prose, 595, 842, body_font_size=9)) == set(table)
+
+
+def test_vertical_reference_cell_preserves_horizontal_heading():
+    cells = [(49, 680, 56, 745, "TABLE 1", 7), (75, 695, 84, 742, "References", 8)]
+    cells.extend((x, 120, x + 7, 240, "Study", 7) for x in range(100, 500, 20))
+    heading = (50, 510, 120, 525, "References", 12)
+    assert set(cp.detect_special_table_region(cells + [heading], 595, 842, body_font_size=9)) == set(cells)
+
+
+def test_two_wide_small_font_table_columns_remain_in_buffer():
+    grid = [(49, 76, 250, 85, "TABLE 1  Study groups", 7)]
+    for y in (96, 110, 124):
+        grid.extend((x, y, x + 70, y + 9, "Group", 7) for x in (50, 180, 310, 450))
+    grid.extend((x, y, x + 243, y + 10, "Long cell description that continues within the table", 7)
+                for y in (158, 170) for x in (50, 305))
+    assert set(cp.detect_special_table_region(grid, 595, 842, body_font_size=9)) == set(grid)

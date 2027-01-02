@@ -77,7 +77,7 @@ def main():
             del r
         print('Timing pass',rep+1,'of 3 complete',flush=True)
     _,audit=cp.seal_streams(list(streams.values()))
-    if audit['root']!='22f713aca9b4ce2fd571c06df2494096b7cccfa40787fecc2f8813ab4ba8becc':
+    if audit['root']!='67add9ed638a45f8f309f77338fdbd49c3824db66c16046cd5bb8ad8a1f2ff53':
         raise ValueError('Unexpected Merkle root')
     write('coverage.csv','paper split pages exact_chunks splits loss sections',sorted(detail))
     med={k:statistics.median(t) for k,t in times.items()}
