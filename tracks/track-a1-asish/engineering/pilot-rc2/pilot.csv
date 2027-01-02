@@ -1,0 +1,7 @@
+paper,passages,exact_fraction,wilson_lower95,sections,floats,tables
+PMC10264675,37,1,0.9059390425448562,"{""Conclusion"": 1, ""Discussion"": 12, ""Introduction"": 7, ""Methods"": 8, ""Results"": 9}",9,3
+PMC10808767,55,1,0.9347128562105721,"{""Conclusion"": 5, ""Discussion"": 8, ""Introduction"": 3, ""ReviewBody"": 39}",4,1
+PMC11136810,67,1,0.9457719757882374,"{""Abstract"": 3, ""Conclusion"": 2, ""Introduction"": 7, ""Methods"": 2, ""ReviewBody"": 53}",5,3
+PMC12030625,44,1,0.919701682217986,"{""Abstract"": 3, ""Conclusion"": 5, ""Discussion"": 15, ""Introduction"": 8, ""Methods"": 10, ""Results"": 3}",3,5
+PMC12662462,45,1,0.9213457380593593,"{""Abstract"": 4, ""Conclusion"": 1, ""Discussion"": 15, ""Introduction"": 7, ""Methods"": 9, ""Results"": 9}",6,1
+PMC12832973,37,1,0.9059390425448562,"{""Conclusion"": 1, ""Discussion"": 10, ""Introduction"": 6, ""Methods"": 6, ""Results"": 14}",14,4
