@@ -28,3 +28,7 @@
 Commit `f97d94c614dfc4e1c696e055147166625e960af3` · 108/108 offline tests passed · seed 2026
 
 Span fidelity was 279/279 on the pilot and 2,327/2,327 overall against the 99% target. The 50 ms target remains open. Contact screening flagged PMC10256327_C0006 for review. See [measurements](engineering/evidence-f97d94c/README.md).
+
+## RC2 layout review
+
+Commit `b42d92a5726f7aa8b0ea933bacbbd7c541532751` restored prose continuity at two pilot joins. All 111 tests passed. The full regression set yielded 2,361 exact slices across 44 papers. Median latency was 49.810 ms in the release review and 51.451 ms in the paired trial. The 50 ms target remains open. See [RC2 measurements](engineering/evidence-b42d92a/README.md).
